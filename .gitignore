@@ -1,0 +1,8 @@
+# Abaikan file model dan log
+*.pkl
+*.DS_Store
+
+# Abaikan file dataset jika ukurannya terlalu besar
+*.csv
+*.xlsx
+*.xlsb
